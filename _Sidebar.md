@@ -1,6 +1,9 @@
 - [Home](https://github.com/pbting/ware-swift/wiki/%E4%B8%BB%E9%A1%B5)
 - 快速开始
    - [QuickStart](https://github.com/pbting/ware-swift/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+- Ware-Swift 概述
+   - [为什么要做这么一个项目]()
+   - [ware-swift 应该需要哪些能力](https://github.com/pbting/ware-swift/wiki/%E7%B3%BB%E7%BB%9F%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%86%85%E6%A0%B8%E5%BA%94%E8%AF%A5%E5%85%B7%E5%A4%87%E4%BB%80%E4%B9%88%E8%83%BD%E5%8A%9B)
 - 系统功能设计
    - [Leader-Follower 选举]()
    - [Leader 重选举]()
