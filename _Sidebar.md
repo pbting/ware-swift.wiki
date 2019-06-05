@@ -1,0 +1,9 @@
+- [Home](https://github.com/pbting/ware-swift/wiki/%E4%B8%BB%E9%A1%B5)
+- 快速开始
+   - [QuickStart](https://github.com/pbting/ware-swift/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+- 系统功能设计
+   - [Leader-Follower 选举]()
+   - [Leader 重选举]()
+   - [Leader-Follower 架构如何感知新节点的加入]()
+   - [Leader-Follower 架构下如何处理工作不正常的节点](https://github.com/spring-cloud-incubator/spring-cloud-alibaba/wiki/SchedulerX)
+   - [Leader-Follower 架构下如何触发一次新的 Leader 选举]()   
