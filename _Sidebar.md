@@ -2,7 +2,7 @@
 - 快速开始
    - [QuickStart](https://github.com/pbting/ware-swift/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 - Ware-Swift 概述
-   - [为什么要做这么一个项目]()(未完成)
+   - [为什么要做这么一个项目](https://github.com/pbting/ware-swift/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%9C%89%E8%BF%99%E4%B9%88%E4%B8%80%E4%B8%AA%E9%A1%B9%E7%9B%AE)
    - [ware-swift 是什么](https://github.com/pbting/ware-swift/wiki/%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%BC%80%E5%8F%91%E5%88%A9%E5%99%A8:-ware-swift-%E7%AE%80%E5%8D%95%E4%BB%8B%E7%BB%8D)
    - [ware-swift 应该需要哪些能力](https://github.com/pbting/ware-swift/wiki/%E7%B3%BB%E7%BB%9F%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%86%85%E6%A0%B8%E5%BA%94%E8%AF%A5%E5%85%B7%E5%A4%87%E4%BB%80%E4%B9%88%E8%83%BD%E5%8A%9B)
 - 系统功能设计
