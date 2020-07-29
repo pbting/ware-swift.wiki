@@ -5,4 +5,4 @@
 1. [使用异步 I/O 大大提高应用程序的性能](https://www.ibm.com/developerworks/cn/linux/l-async/index.html?spm=ata.13261165.0.0.637d19b9raZxtE)
 1. [OpenHFT](https://github.com/OpenHFT)
 1. [Java Direct I/O](https://github.com/smacke/jaydio)
-1. [(LSM-Tree](https://www.cs.umb.edu/~poneil/lsmtree.pdf)
+1. [LSM-Tree](https://www.cs.umb.edu/~poneil/lsmtree.pdf)
