@@ -8,5 +8,7 @@
 1. [Java Direct I/O](https://github.com/smacke/jaydio)
 1. [LSM-Tree](https://www.cs.umb.edu/~poneil/lsmtree.pdf)
 1. [C++ Reference Doc](https://en.cppreference.com/w/cpp/container/map)
-1. [Netty PoolArena-(强烈建议学习)](https://www.lvbby.com/p/md/1902031144128857282008)
+1. Netty 内存管理
+   * [Netty PoolArena-(强烈建议学习)](https://www.lvbby.com/p/md/1902031144128857282008)
+   * [一文看懂netty内存池原理](http://insci.cn/principle_20191002214631.html)
 1. [图数据库产品大全](https://dbdb.io/browse?data-model=graph)
