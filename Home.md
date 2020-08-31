@@ -14,3 +14,7 @@
    * [Netty PoolArena-(强烈建议学习)](https://www.lvbby.com/p/md/1902031144128857282008)
    * [一文看懂netty内存池原理](http://insci.cn/principle_20191002214631.html)
 1. [图数据库产品大全](https://dbdb.io/browse?data-model=graph)
+1. TCP State Transition Diagram
+   * [18.6 TCP State Transition Diagram](https://flylib.com/books/en/3.223.1.188/1/)
+   * [TCP/IP State Transition Diagram (RFC793)](https://users.cs.northwestern.edu/~agupta/cs340/project2/TCPIP_State_Transition_Diagram.pdf)
+   * [Establishment of a TCP connection, state diagram](https://www.loriotpro.com/Products/On-line_Documentation_V5/LoriotProDoc_EN/C3-Introduction_to_Network_Supervision/C3-F8_TCP_Overview_EN.htm) 
