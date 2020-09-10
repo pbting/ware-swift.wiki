@@ -17,6 +17,7 @@
 1. Netty 内存管理
    * [Netty PoolArena-(强烈建议学习)](https://www.lvbby.com/p/md/1902031144128857282008)
    * [一文看懂netty内存池原理](http://insci.cn/principle_20191002214631.html)
+   * [Netty如何实现高性能内存管理](https://juejin.im/post/6844904034801811469#comment)
 1. [图数据库产品大全](https://dbdb.io/browse?data-model=graph)
 1. TCP State Transition Diagram
    * [18.6 TCP State Transition Diagram](https://flylib.com/books/en/3.223.1.188/1/)
